@@ -1,47 +1,53 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-        crossorigin="anonymous">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cuidamos lo que más quieres. Agencia profesional de niñeras.">
+  <title>Pequeños Cuidados | Agencia de niñeras</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
         <div class="container">
-            <h1><a class="navbar-brand fw-bold" href="index.html">Agencia de niñeras</a></h1>
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#menu">
-
-                <span class="navbar-toggler-icon"></span>
-
-            </button>
+            <a class="navbar-brand fw-bold" href="index.html">
+            <span class="brand-mark">♥</span> Pequeños Cuidados</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="menu">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index.html">Inicio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#servicios">Sobre nosotros</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#nosotros">Servicios</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contacto">Contacto</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contacto">Inicio de sesión</a>
-                    </li>
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="productos.html">Servicios</a></li><li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sitios">Sitios de interés</a></li>
+                    <li class="nav-item ms-lg-2"><button class="btn btn-outline-primary btn-sm px-3" data-bs-toggle="modal" data-bs-target="#loginModal">Iniciar sesión</button></li>
                 </ul>
             </div>
         </div>
     </nav>
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <header class="hero">
+        <div class="container"><div class="row align-items-center min-vh-75 g-5"><div class="col-lg-6">
+            <span class="eyebrow">Cuidado confiable, cariño de verdad</span><h1 class="display-3 fw-bold mt-3">Su tranquilidad,<br><span class="text-accent">nuestra prioridad.</span></h1>
+            <p class="lead text-secondary my-4">Conectamos a tu familia con niñeras cuidadosas, preparadas y comprometidas con el bienestar de tus pequeños.</p>
+            <a class="btn btn-primary btn-lg me-2" href="productos.html">Conoce nuestros servicios</a><a class="btn btn-light btn-lg" href="contacto.html">Solicitar información</a>
+            <div class="trust-line mt-4"><span>✓ Personal verificado</span><span>✓ Atención cercana</span><span>✓ Cuidado responsable</span></div>
+            </div><div class="col-lg-6"><div class="hero-photo"><img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1100&q=85" alt="Madre jugando con su hija"><div class="floating-note"><strong>♥ Cuidamos con amor</strong><small>Atención pensada para cada familia</small></div></div></div></div>
+        </div>
+    </header>
+    <section class="section-pad"><div class="container text-center"><span class="eyebrow">¿Por qué elegirnos?</span><h2 class="section-title">Un cuidado que da confianza</h2><p class="section-intro">Sabemos que elegir quién acompaña a tus hijos es una decisión importante.</p>
+        <div class="row g-4 mt-3"><div class="col-md-4"><div class="feature-card"><div class="feature-icon">♡</div><h3>Calidez humana</h3><p>Promovemos un ambiente respetuoso, afectuoso y seguro para cada niño.</p></div></div>
+        <div class="col-md-4"><div class="feature-card"><div class="feature-icon">✦</div><h3>Selección cuidadosa</h3><p>Priorizamos la responsabilidad, experiencia y referencias del personal.</p></div></div>
+        <div class="col-md-4"><div class="feature-card"><div class="feature-icon">⌂</div><h3>Soluciones flexibles</h3><p>Alternativas de acompañamiento que se adaptan a la rutina familiar.</p></div></div></div></div>
+    </section>
+    <section class="section-pad soft-bg"><div class="container"><div class="row align-items-center g-5"><div class="col-lg-6"><img class="rounded-4 shadow-sm w-100" src="https://images.unsplash.com/photo-1503454537195-1dc0d6e0b0e3?auto=format&fit=crop&w=1000&q=85" alt="Niño jugando al aire libre"></div><div class="col-lg-6"><span class="eyebrow">Acompañamos cada etapa</span><h2 class="section-title text-start">Más que cuidar, ayudamos a crecer.</h2><p class="text-secondary">Creamos experiencias de cuidado en las que el juego, el aprendizaje y el bienestar son protagonistas. Conoce nuestro equipo y encuentra el servicio que mejor se ajusta a tu hogar.</p><a href="nosotros.html" class="btn btn-primary">Conócenos</a></div></div></div>
+    </section>
+    <section class="section-pad" id="sitios"><div class="container"><div class="text-center"><span class="eyebrow">Recursos para familias</span><h2 class="section-title">Sitios de interés</h2></div><div class="row g-3 mt-3">
+        <div class="col-md-4"><a class="resource-link" href="https://www.icbf.gov.co/" target="_blank" rel="noopener">ICBF <span>↗</span><small>Bienestar y protección de la niñez en Colombia</small></a></div>
+        <div class="col-md-4"><a class="resource-link" href="https://www.unicef.org/es" target="_blank" rel="noopener">UNICEF <span>↗</span><small>Derechos y desarrollo de la infancia</small></a></div>
+        <div class="col-md-4"><a class="resource-link" href="https://www.minsalud.gov.co/" target="_blank" rel="noopener">Ministerio de Salud <span>↗</span><small>Orientación y promoción de la salud</small></a></div></div></div></section>
+    <footer class="footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© 2026 Pequeños Cuidados. Proyecto académico.</span><span>Hecho con cariño para las familias.</span></div>
+    </footer>
+        <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header border-0"><div><span class="eyebrow">Bienvenido/a</span><h2 class="modal-title fs-4">Iniciar sesión</h2></div><button class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+    <div class="modal-body"><form id="loginForm"><div class="mb-3"><label class="form-label" for="loginUser">Usuario o correo</label><input class="form-control" id="loginUser" required></div><div class="mb-3"><label class="form-label" for="loginPassword">Contraseña</label><input type="password" class="form-control" id="loginPassword" required></div><div id="loginMessage" class="form-message" role="status"></div><button class="btn btn-primary w-100 mt-2">Ingresar</button></form><p class="text-center small mt-3 mb-0">¿Aún no tienes cuenta? <a href="registro.html">Regístrate aquí</a></p></div></div></div></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/funciones.js"></script>
 </body>
 </html>
